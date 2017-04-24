@@ -1,0 +1,6 @@
+   -  [[Machine learning|Machine learning]] 
+   -  [[Computer science|Computer science]] 
+   -  [[Data science|Data science]] 
+   -  [[Mathematics|Mathematics]] 
+   -  [[NLP|NLP]]
+   -  [[Games|Games]]
