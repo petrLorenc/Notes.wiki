@@ -1,0 +1,3 @@
+ - News from all part of ML : [Ai-Valley](http://ai-valley.com/posts/trending)
+ - Not so often updated news : [Distill](http://distill.pub/)
+ - Latest research from **Google** : [Google](https://research.googleblog.com/)
