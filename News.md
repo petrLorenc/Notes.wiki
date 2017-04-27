@@ -1,1 +1,1 @@
--[[Resource of News|Resource of News]]
+ - [[Resource of News|Resource of News]]
