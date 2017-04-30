@@ -1,2 +1,2 @@
  - [Scikit-image](http://scikit-image.org/docs/stable/auto_examples/index.html)
- - 
+ - [Sequence classification toolkit for Python](https://github.com/larsmans/seqlearn)
